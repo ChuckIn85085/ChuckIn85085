@@ -19,4 +19,4 @@ Windows infrastructure specialist with 25+ years of Active Directory and Windows
 ## A bit more
 I'm based in Overgaard, AZ, and open to remote and Phoenix-area hybrid roles. I also run Top of the Rim IT Consulting, which handles small business IT and the websites I design and host.
 
-[LinkedIn](https://www.linkedin.com/in/charleswaters/) · [totrconsulting.com](https://totrconsulting.com)
+[Chuck's LinkedIn](https://www.linkedin.com/in/charleswaters/) · [Top of the Rim IT Consulting](https://totrconsulting.com)
